@@ -1,6 +1,6 @@
 # StyleNow - Plataforma Web
 ## Resumen del Proyecto
-La aplicación móvil de StyleNow ha sido diseñada para resolver uno de los mayores desafíos del comercio electrónico de moda: la desconfianza del usuario al comprar vestuario en línea sin experimentar físicamente el producto.
+La aplicación web de StyleNow ha sido diseñada para resolver uno de los mayores desafíos del comercio electrónico de moda: la desconfianza del usuario al comprar vestuario en línea sin experimentar físicamente el producto.
 
 A través de un prototipo interactivo desarrollado en html con css y javascript, la plataforma tiene como intención entregar una primera versión de experiencia amigable, fácil de usar y con información clara.
 
