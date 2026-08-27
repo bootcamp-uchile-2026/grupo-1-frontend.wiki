@@ -22,7 +22,7 @@ Commit: [d933cf99a65f75221b7e4a3d68b53e80d8220d0f](https://github.com/bootcamp-u
 
 ### [27-08-2026] - Refactor de código
 
-Evento: Se refactoriza código existente para mejorar mantenibilidad y legibilidad.
+Evento: Se refactoriza código existente para mejorar mantenibilidad y legibilidad. 
 Razón: había mucho código css duplicado y estaba desordenado, ya que estabamos trabajando algunos con archivo css por archivo html y otros con un archivo styles.css grande con todo el css de los estilos que iban creando. Para acercarnos a una buena práctica, ana lo separó en carpetas:
 > /css
 > > views/ <- archivos .css con estilos por vista
