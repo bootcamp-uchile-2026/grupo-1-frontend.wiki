@@ -1,3 +1,4 @@
+```
 grupo-1-frontend/
   ├── .gitignore
   ├── LICENSE
@@ -24,3 +25,4 @@ grupo-1-frontend/
           ├── catalogo.css
           ├── comunidad.css
           └── cambios-y-devoluciones.css
+```
