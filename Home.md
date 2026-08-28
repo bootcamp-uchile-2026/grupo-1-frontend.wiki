@@ -4,7 +4,73 @@ La aplicación web de StyleNow ha sido diseñada para resolver uno de los mayore
 
 A través de un prototipo interactivo desarrollado en html con css y javascript, la plataforma tiene como intención entregar una primera versión de experiencia amigable, fácil de usar y con información clara.
 
-## Changelog (Registro de cambios)
+## Channelog (Registro de cambios)
+
+### [28-08-2026] - Subnavbar: estilos y orden correcto
+Evento: Se corrigen estilos de hover/click en botones del header, se reordenan los botones de la subnavbar y se corrige
+la navbar en la sección "Ayuda".
+  * Rama de origen: `fix/subnavbar`
+  * Autor: ana-munoz
+  * Commit: [7193870fec8ea534b25e1c501ed6660193f645d7](https://github.com/bootcamp-uchile-2026/grupo-1-frontend/commit/719
+  3870fec8ea534b25e1c501ed6660193f645d7)
+
+### [28-08-2026] - Ajuste de estilos del carrito de compras
+
+  Evento: Se corrige el contenedor del carrito, que no mostraba las líneas al lado de los placeholders de imágenes.
+  * Rama de origen: `fix/carrito-compras`
+  * Autor: ana-munoz
+  * Commit: [0681b92befb389f4a84ec9fbe4fc3161511901e4](https://github.com/bootcamp-uchile-2026/grupo-1-frontend/commit/068
+  1b92befb389f4a84ec9fbe4fc3161511901e4)
+
+  ### [28-08-2026] - Renombre de PDP a detalle-producto
+
+  Evento: Se renombra la sigla PDP a "detalle-producto" en el código.
+  * Rama de origen: `fix/rename-pdp`
+  * Autor: ana-munoz
+  * Commit: [e24fa001e23d0c16c443d0fb2846547752ec054d](https://github.com/bootcamp-uchile-2026/grupo-1-frontend/commit/e24
+  fa001e23d0c16c443d0fb2846547752ec054d)
+
+  3870fec8ea534b25e1c501ed6660193f645d7)
+
+  ### [28-08-2026] - Ajuste de estilos del carrito de compras
+
+  Evento: Se corrige el contenedor del carrito, que no mostraba las líneas al lado de los placeholders de imágenes.
+  * Rama de origen: `fix/carrito-compras`
+  * Autor: ana-munoz
+  * Commit: [0681b92befb389f4a84ec9fbe4fc3161511901e4](https://github.com/bootcamp-uchile-2026/grupo-1-frontend/commit/068
+  1b92befb389f4a84ec9fbe4fc3161511901e4)
+
+  ### [28-08-2026] - Renombre de PDP a detalle-producto
+
+  Evento: Se renombra la sigla PDP a "detalle-producto" en el código.
+  * Rama de origen: `fix/rename-pdp`
+  * Autor: ana-munoz
+  * Commit: [e24fa001e23d0c16c443d0fb2846547752ec054d](https://github.com/bootcamp-uchile-2026/grupo-1-frontend/commit/e24
+  fa001e23d0c16c443d0fb2846547752ec054d)
+
+  ### [28-08-2026] - Eliminación de elemento extra en highlights-bar
+
+  Evento: Se elimina un elemento extra en la sección highlights-bar de la vista Home.
+  * Rama de origen: `fix/home-highlight`
+  * Autor: Ipaz-hub
+  * Commit: [ecd1e4f2c760d4f7b7d1be1e70e5f4384b5d7c2f](https://github.com/bootcamp-uchile-2026/grupo-1-frontend/commit/ecd
+  1e4f2c760d4f7b7d1be1e70e5f4384b5d7c2f)
+
+  ### [27-08-2026] - Actualización final de README HT-01
+
+  Evento: Se finaliza la actualización del README correspondiente a la tarea HT-01.
+  * Rama de origen: `ECohenB-patch-1`
+  * Autor: Emariana Cohen
+  * Commit: [f429ca42712699c1f9b02d8e7a2328767273c7a0](https://github.com/bootcamp-uchile-2026/grupo-1-frontend/commit/f42
+  9ca42712699c1f9b02d8e7a2328767273c7a0)
+
+  ### [27-08-2026] - Comentarios línea a línea en componentes.js
+
+  Evento: Se agregan comentarios línea a línea en el archivo `componentes.js` para explicar su funcionamiento.
+  * Rama de origen: `chore/componentes-comentados`
+  * Autor: ana-munoz
+  * Commit: [a454f5e5bc61286dc68edd1295d2f7f3a886b38d](https://github.com/bootcamp-uchile-2026/grupo-1-frontend/commit/a45
+  4f5e5bc61286dc68edd1295d2f7f3a886b38d)
 
 ### [27-08-2026] - Revert de actualización de README
 
