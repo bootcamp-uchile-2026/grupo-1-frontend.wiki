@@ -106,3 +106,48 @@ En este hito, el equipo front hizo un primer acercamiento a la identificación e
     *   No cuenta con interacciones para este hito.
 *   **Visual:**
 <img width="918" height="925" alt="image" src="https://github.com/user-attachments/assets/e6c71688-0937-4f9d-b17b-80005dd3c378" />
+
+
+## Archivos adicionales utilizados
+### `base.css``
+* **Objetivo:** Definir un estilo general que utilizan todas las páginas, como los colores, tamaño de la vista, márgenes de cada componente incluído en el .css, estilo de placeholder para imagenes dummy, entre otros.
+* **Archivo css:** `./css/base.css`
+
+### `Components.js``
+* **Objetivo:** es el encargado de que se muestre el header y el footer en todas las vistas, invocando los archivos `header.html`y `footer.html` en cada una mediante la incorporación de un `script`.
+
+Además, permite que la sub-navbar que se despliega desde el botón "**Ayuda**" sea accionable, habilitando el clic en la sección "Cambios y Devoluciones".
+``
+// carga un archivo HTML (url) y lo inyecta dentro del elemento con id = contenedorId
+async function cargarHeaderFooter(url, contenedorId) {
+    const response = await fetch(url); // pide el archivo HTML al servidor
+    const contenido = await response.text(); // convierte la respuesta a texto plano (HTML)
+    document.getElementById(contenedorId).innerHTML = contenido; // inserta el HTML en el contenedor
+}
+
+async function init() {
+    // carga el header y el footer esperando a que cada uno termine antes de seguir
+    await cargarHeaderFooter('header.html', 'header-component');
+    await cargarHeaderFooter('footer.html', 'footer-component');
+
+
+    const navAyuda = document.querySelector('.nav-ayuda'); // botón/link "Ayuda" del navbar
+    const navDropdown = document.querySelector('.nav-dropdown'); // contenedor del dropdown de Ayuda
+    const subnavbar = document.querySelector('.subnavbar'); // menú desplegable que se muestra/oculta
+
+    // evento para mostrar/ocultar el subnavbar al hacer click en Ayuda
+    navAyuda.addEventListener('click', (evento) => {
+        evento.preventDefault(); // evita que el link navegue a otra página
+        evento.stopPropagation(); // evita que el click también dispare el listener del document (línea 24)
+        subnavbar.classList.toggle('activo'); // agrega o quita la clase 'activo' para mostrar/ocultar
+    });
+
+    // al hacer click fuera del subnavbar, se cierra
+    document.addEventListener('click', (evento) => {
+        if (!navDropdown.contains(evento.target)) { // si el click fue fuera del dropdown de Ayuda
+            subnavbar.classList.remove('activo'); // se oculta el subnavbar
+        }
+    });
+}
+init(); // ejecuta todo apenas se carga el script
+```
