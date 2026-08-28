@@ -117,7 +117,7 @@ En este hito, el equipo front hizo un primer acercamiento a la identificación e
 * **Objetivo:** es el encargado de que se muestre el header y el footer en todas las vistas, invocando los archivos `header.html`y `footer.html` en cada una mediante la incorporación de un `script`.
 
 Además, permite que la sub-navbar que se despliega desde el botón "**Ayuda**" sea accionable, habilitando el clic en la sección "Cambios y Devoluciones".
-``
+```
 // carga un archivo HTML (url) y lo inyecta dentro del elemento con id = contenedorId
 async function cargarHeaderFooter(url, contenedorId) {
     const response = await fetch(url); // pide el archivo HTML al servidor
