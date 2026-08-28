@@ -109,11 +109,11 @@ En este hito, el equipo front hizo un primer acercamiento a la identificación e
 
 
 ## Archivos adicionales utilizados
-### `base.css``
+### `base.css`
 * **Objetivo:** Definir un estilo general que utilizan todas las páginas, como los colores, tamaño de la vista, márgenes de cada componente incluído en el .css, estilo de placeholder para imagenes dummy, entre otros.
 * **Archivo css:** `./css/base.css`
 
-### `Components.js``
+### `Components.js`
 * **Objetivo:** es el encargado de que se muestre el header y el footer en todas las vistas, invocando los archivos `header.html`y `footer.html` en cada una mediante la incorporación de un `script`.
 
 Además, permite que la sub-navbar que se despliega desde el botón `Ayuda` sea accionable, habilitando el clic en la sección "Cambios y Devoluciones".
