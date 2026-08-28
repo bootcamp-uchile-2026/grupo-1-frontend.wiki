@@ -107,6 +107,15 @@ En este hito, el equipo front hizo un primer acercamiento a la identificación e
 *   **Visual:**
 <img width="918" height="925" alt="image" src="https://github.com/user-attachments/assets/e6c71688-0937-4f9d-b17b-80005dd3c378" />
 
+### Comunidad
+* **Nombre:** comunidad.html (archivo `./comunidad.html`)
+* **Archivo css:** `comunidad.css` (`./css/views/comunidad.css`)
+* **Objetivo:** Mostrar información relacionada a reviews de los distintos clientes, posts en redes sociales que etiqueten a la tienda.
+*   **Descripción de Interacciones:**
+    *   No cuenta con interacciones para este hito.
+*   **Visual:**
+<img width="1130" height="887" alt="image" src="https://github.com/user-attachments/assets/eaee0689-849b-48ec-87af-91e04c25c3d8" />
+
 
 ## Archivos adicionales utilizados
 ### `base.css`
