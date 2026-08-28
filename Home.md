@@ -6,6 +6,22 @@ A través de un prototipo interactivo desarrollado en html con css y javascript,
 
 ## Channelog (Registro de cambios)
 
+### [28-08-2026] - Actualización de README con instrucciones de instalación
+
+  Evento: Se agregan instrucciones de instalación al README del proyecto.
+  * Rama de origen: `ana-munoz-patch-1`
+  * Autor: ana-munoz
+  * Commit: [79eaaa51f08f3cfd09d1ab23033786a92f03bbb4](https://github.com/bootcamp-uchile-2026/grupo-1-frontend/commit/79e
+  aaa51f08f3cfd09d1ab23033786a92f03bbb4)
+
+  ### [28-08-2026] - Revisión de estructura HTML
+
+  Evento: Se revisan los archivos HTML del proyecto para corroborar que todos mantengan la misma estructura.
+  * Rama de origen: `fix/html-audit`
+  * Autor: ana-munoz
+  * Commit: [c12cf836b172f50b94579d67ad661bd5fbb18b3a](https://github.com/bootcamp-uchile-2026/grupo-1-frontend/commit/c12
+  cf836b172f50b94579d67ad661bd5fbb18b3a)
+
 ### [28-08-2026] - Subnavbar: estilos y orden correcto
 Evento: Se corrigen estilos de hover/click en botones del header, se reordenan los botones de la subnavbar y se corrige
 la navbar en la sección "Ayuda".
