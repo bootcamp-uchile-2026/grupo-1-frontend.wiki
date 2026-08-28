@@ -78,7 +78,7 @@ En este hito, el equipo front hizo un primer acercamiento a la identificación e
 *   **Descripción de Interacciones:**
     *   Producto listado: al hacer click en uno de los productos listados en el Catálogo, redirige a la vista `PDP.html`.
 *   **Visual:**
-<img width="889" height="881" alt="image" src="https://github.com/user-attachments/assets/8d22389a-f83a-4f61-91de-9ab7952e1f3d" />
+<img width="1130" height="1039" alt="image" src="https://github.com/user-attachments/assets/2f21cd1f-ce25-42de-a525-f33bca2abab5" />
 
 ### Ficha del producto
 * **Nombre:** PDP.html (archivo `./PDP.html`)
