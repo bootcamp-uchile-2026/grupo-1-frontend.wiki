@@ -6,6 +6,13 @@ A través de un prototipo interactivo desarrollado en html con css y javascript,
 
 ## Channelog (Registro de cambios)
 
+##[29-08-2026] - Release del Hito 1 a main
+
+  Evento: Se crea la rama release/hito-1 desde develop y se realiza el PR a main, integrando todos los cambios del hito 1.
+  * Rama de origen: release/hito-1
+  * Autor: ana-munoz
+  * Commit: de002bd1feb2820df647a384672c949e43efbafd
+
 ### [28-08-2026] - Actualización de README con instrucciones de instalación
 
   Evento: Se agregan instrucciones de instalación al README del proyecto.
