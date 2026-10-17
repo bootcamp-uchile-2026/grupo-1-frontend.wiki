@@ -35,7 +35,7 @@ A través de un prototipo interactivo desarrollado en html con css y javascript,
   * Commit: [79eaaa51f08f3cfd09d1ab23033786a92f03bbb4](https://github.com/bootcamp-uchile-2026/grupo-1-frontend/commit/79e
   aaa51f08f3cfd09d1ab23033786a92f03bbb4)
 
-  ### [28-08-2026] - Revisión de estructura HTML
+### [28-08-2026] - Revisión de estructura HTML
 
   Evento: Se revisan los archivos HTML del proyecto para corroborar que todos mantengan la misma estructura.
   * Rama de origen: `fix/html-audit`
