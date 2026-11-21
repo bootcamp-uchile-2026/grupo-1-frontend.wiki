@@ -23,7 +23,7 @@ StyleNow es una tienda web de moda y accesorios del Grupo 1 del Bootcamp DCC 202
 ## Hitos del frontend
 
 | Hito | Alcance y evidencia |
-| --- | --- |
+
 | Hito 1 | Prototipo navegable en HTML, CSS y JavaScript. Ver [Entregables del Hito 1](/bootcamp-uchile-2026/grupo-1-frontend/wiki/Entregables-Hito-1) y [estructura de carpetas](/bootcamp-uchile-2026/grupo-1-frontend/wiki/HITO-1-%E2%80%90-Estructura-de-carpetas). |
 
 | Hito 2 | Migración del frontend a React. Ver [PR #84](https://github.com/bootcamp-uchile-2026/grupo-1-frontend/pull/84) y [release `hito-2`](https://github.com/bootcamp-uchile-2026/grupo-1-frontend/releases/tag/hito-2). |
